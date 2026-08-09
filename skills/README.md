@@ -47,7 +47,7 @@ Connectors to external tools and APIs.
 
 | Skill | Description | Status |
 |-------|-------------|--------|
-| _(none yet)_ | | |
+| [e2a](integrations/e2a/SKILL.md) | Connect one LingTai agent to one e2a inbox with least-privilege, thread-safe email handling. | Available |
 
 ### examples
 
